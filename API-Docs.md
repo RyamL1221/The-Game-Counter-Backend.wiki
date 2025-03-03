@@ -1,0 +1,24 @@
+Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and Numpy in order to set up our backend.
+
+# Endpoints:
+
+## /plus-one:
+
+**METHOD: POST
+
+**BODY REQUEST TYPE**: JSON
+
+**EXAMPLE BODY REQUEST**:
+
+```
+"auth_token": "token",
+"email": "email@email.com"
+```
+
+**Return:**
+
+| Situation           | Return Value              
+|---------------------|----------------------------|
+| Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
+| Added Plus One Successfully       | {'statusCode': 200, user_data}
+| Internal error      | {'statusCode': 500, message: 'Internal server error'}
