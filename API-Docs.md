@@ -4,7 +4,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 ## /plus-one:
 
-**METHOD: POST
+**METHOD**: POST
 
 **BODY REQUEST TYPE**: JSON
 
