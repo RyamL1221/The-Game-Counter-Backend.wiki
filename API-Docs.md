@@ -42,6 +42,8 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| JSON body does not match schema | {'statusCode': 400, message: 'JSON body does not match schema'} 
+| Invalid or Expired Auth Token | {'statusCode': 401, message: 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
 | Retrieved data successfully       | {'statusCode': 200, body: [user_data]}
 | Internal error      | {'statusCode': 500, message: 'Internal server error'}
