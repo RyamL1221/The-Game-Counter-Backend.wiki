@@ -104,7 +104,9 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 ```
 "email": "email@email.com",
-"password": "password"
+"password": "password",
+"security_question": "question",
+"security_answer": "answer"
 ```
 
 **Return:**
