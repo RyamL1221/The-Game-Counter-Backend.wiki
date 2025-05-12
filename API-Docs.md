@@ -19,6 +19,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| No JSON provided | {'statusCode': 400, 'error': 'No JSON data provided'}
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | Invalid or Expired Auth Token | {'statusCode': 401, 'error': 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, 'error': 'Email not found'}              
@@ -42,6 +43,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| No JSON provided | {'statusCode': 400, 'error': 'No JSON data provided'}
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | Invalid or Expired Auth Token | {'statusCode': 401, 'error': 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, 'error': 'Email not found'}              
@@ -65,6 +67,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| No JSON provided | {'statusCode': 400, 'error': 'No JSON data provided'}
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | Invalid or Expired Auth Token | {'statusCode': 401, 'error': 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, 'error': 'Email not found'}              
@@ -88,6 +91,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| No JSON provided | {'statusCode': 400, 'error': 'No JSON data provided'}
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | Invalid credentials | {'statusCode': 401, 'error': 'Invalid credentials'}
 | Email doesn't exist in DB | {'statusCode': 404, 'error': 'Email not found'}              
@@ -113,6 +117,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| No JSON provided | {'statusCode': 400, 'error': 'No JSON data provided'}
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | Email already exists| {'statusCode': 409, 'error': 'Email already exists'}
 | Register Successfully      | {'statusCode': 200, message: 'User registered successfully'}
@@ -134,6 +139,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
+| No JSON provided | {'statusCode': 400, 'error': 'No JSON data provided'} 
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | Email doesn't exist in DB | {'statusCode': 404, 'error': 'Email not found'}              
 | Retrieved data successfully       | {'statusCode': 200, 'security_question': 'question'}
