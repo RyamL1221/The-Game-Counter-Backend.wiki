@@ -168,5 +168,21 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | JSON body does not match schema | {'statusCode': 400, 'error': 'JSON body does not match schema'} 
 | New and confirm passwords don't match | {'statusCode': 400, 'error': 'New password and confirm password do not match'} 
 | Email doesn't exist in DB | {'statusCode': 404, 'error': 'Email not found'}              
-| Changed passwors successfully | {'statusCode': 200, 'message': 'Password changed successfully'}
+| Changed password successfully | {'statusCode': 200, 'message': 'Password changed successfully'}
+| Internal error      | {'statusCode': 500, 'error': 'Internal server error'}
+
+## /data-analysis:
+
+**METHOD**: GET
+
+**BODY REQUEST TYPE**: **N/A**
+
+**EXAMPLE BODY REQUEST**: **N/A**
+
+**Return:**
+
+| Situation           | Return Value              
+|---------------------|----------------------------|
+| No Users Found     | {'statusCode': 404, 'error': 'No data found'}
+| Success      | {'statusCode': 200, "n": int(np_arr.size), "mean": np.mean(np_arr), "median": np.median(np_arr), "std_dev": np.std(np_arr), "variance": np.var(np_arr), "min": np.min(np_arr), "max": np.max(np_arr)}
 | Internal error      | {'statusCode': 500, 'error': 'Internal server error'}
