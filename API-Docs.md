@@ -23,7 +23,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | Invalid or Expired Auth Token | {'statusCode': 401, message: 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
 | Added Plus One Successfully       | {'statusCode': 200, body: [user_data]}
-| Internal error      | {'statusCode': 500, message: 'Internal server error'}
+| Internal error      | {'statusCode': 500, error: 'Internal server error'}
 
 ## /read:
 
@@ -46,7 +46,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | Invalid or Expired Auth Token | {'statusCode': 401, message: 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
 | Retrieved data successfully       | {'statusCode': 200, body: [user_data]}
-| Internal error      | {'statusCode': 500, message: 'Internal server error'}
+| Internal error      | {'statusCode': 500, error: 'Internal server error'}
 
 ## /minus-one:
 
@@ -69,7 +69,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | Invalid or Expired Auth Token | {'statusCode': 401, message: 'Invalid Auth Token'}
 | Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
 | Subtracted One Successfully       | {'statusCode': 200, body: [user_data]}
-| Internal error      | {'statusCode': 500, message: 'Internal server error'}
+| Internal error      | {'statusCode': 500, error: 'Internal server error'}
 
 ## /login:
 
@@ -92,7 +92,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | Invalid credentials | {'statusCode': 401, message: 'Invalid credentials'}
 | Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
 | Login Successful      | {'statusCode': 200, token: token, message: 'Login successful'}
-| Internal error      | {'statusCode': 500, message: 'Internal server error'}
+| Internal error      | {'statusCode': 500, error: 'Internal server error'}
 
 ## /register:
 
@@ -116,7 +116,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | JSON body does not match schema | {'statusCode': 400, message: 'JSON body does not match schema'} 
 | Email already exists| {'statusCode': 409, message: 'Email already exists'}
 | Register Successfully      | {'statusCode': 200, message: 'User registered successfully'}
-| Internal error      | {'statusCode': 500, message: 'Internal server error'}
+| Internal error      | {'statusCode': 500, error: 'Internal server error'}
 
 ## /get-security-question:
 
@@ -137,4 +137,4 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | JSON body does not match schema | {'statusCode': 400, message: 'JSON body does not match schema'} 
 | Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
 | Retrieved data successfully       | {'statusCode': 200, 'security_question': 'question'}
-| Internal error      | {'statusCode': 500, message: 'Internal server error'}
+| Internal error      | {'statusCode': 500, error: 'Internal server error'}
