@@ -117,3 +117,24 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 | Email already exists| {'statusCode': 409, message: 'Email already exists'}
 | Register Successfully      | {'statusCode': 200, message: 'User registered successfully'}
 | Internal error      | {'statusCode': 500, message: 'Internal server error'}
+
+## /get-security-question:
+
+**METHOD**: GET
+
+**BODY REQUEST TYPE**: JSON
+
+**EXAMPLE BODY REQUEST**:
+
+```
+"email": "email@email.com"
+```
+
+**Return:**
+
+| Situation           | Return Value              
+|---------------------|----------------------------|
+| JSON body does not match schema | {'statusCode': 400, message: 'JSON body does not match schema'} 
+| Email doesn't exist in DB | {'statusCode': 404, message: 'Email not found'}              
+| Retrieved data successfully       | {'statusCode': 200, 'security_question': 'question'}
+| Internal error      | {'statusCode': 500, message: 'Internal server error'}
