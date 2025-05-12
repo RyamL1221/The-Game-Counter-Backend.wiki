@@ -27,7 +27,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 ## /read:
 
-**METHOD**: GET
+**METHOD**: POST
 
 **BODY REQUEST TYPE**: JSON
 
@@ -120,7 +120,7 @@ Welcome to the The Game Counter Backend wiki! We'll be using Python, Flask, and 
 
 ## /get-security-question:
 
-**METHOD**: GET
+**METHOD**: POST
 
 **BODY REQUEST TYPE**: JSON
 
